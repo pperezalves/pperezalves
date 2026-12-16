@@ -8,7 +8,17 @@ I’m usually the person asking why the numbers don’t quite add up. A hotel is
 
 That curiosity takes me from crawl data and structured markup to content strategy, AI citations and revenue reporting. When I find myself running the same checks over and over, I look for a way to automate them.
 
+I spend time studying how AI search systems retrieve web content, select passages and ground answers in source material. I use that research to build audit frameworks that help teams distinguish an access issue from a retrieval gap or a claim the source doesn't support.
+
 ## What I’m building
+
+### [AI Search Readiness Framework](https://pperezalves.github.io/ai-search-readiness/)
+
+What happens when the right answer is on the page, but the search only retrieves half the story? I built a small search index so you can change the copy or the context around a paragraph and inspect exactly which passages come back.
+
+Try the hospitality, SaaS and aviation examples, or bring your own pages. The lab uses BM25 to make the retrieval step reproducible.
+
+[Run an experiment ↗](https://pperezalves.github.io/ai-search-readiness/) · [Read the audit protocol](https://github.com/pperezalves/ai-search-readiness#readme)
 
 ### [OTA & Brand Consistency Checker](https://pperezalves.github.io/ota-consistency-checker/)
 
