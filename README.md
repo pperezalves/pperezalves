@@ -24,11 +24,21 @@ I built this to test how much a section heading affects passage retrieval. I run
 
 [Demo](https://pperezalves.github.io/ai-search-readiness/) · [Methodology](https://github.com/pperezalves/ai-search-readiness#readme)
 
-## Other questions I’m working on
+## Current research interests
 
-- **AI visibility** — How often does a brand get recommended without its own website being cited? Which sources shape the answer?
-- **Technical SEO** — How can we catch broken links and changes to structured data before the next scheduled audit?
-- **Reporting** — Which changes in rankings and traffic actually matter for bookings, leads or revenue?
+I’m studying how passage boundaries and entity names affect retrieval, when a citation actually supports a claim, and how much AI visibility changes when the same questions are asked across markets.
+
+In my [AI Search Research Lab experiment](https://github.com/pperezalves/ai-search-research-lab), adding section headings brought three previously missed answers into the results. All three ranked last. The four fictional cases are small enough to inspect by hand.
+
+## Search tools and workflows
+
+| Project | What you can do |
+| --- | --- |
+| [AI Citation Gap Analysis](https://github.com/pperezalves/ai-citation-gap-analysis) | Find answers that mention a brand but cite other sites. |
+| [Search Intelligence Dashboard](https://pperezalves.github.io/search-intelligence-dashboard/) | Compare organic clicks, revenue, mentions, and citations by market. |
+| [Schema Drift Monitor](https://github.com/pperezalves/schema-drift-monitor) | Check which entities and properties changed after a release. |
+| [International SEO Framework](https://github.com/pperezalves/international-seo-framework) | Review market fit and test hreflang relationships across localized pages. |
+| [SEO Automation Workflows](https://github.com/pperezalves/seo-automation-workflows) | Compare two crawls and prioritize new issues using baseline clicks. |
 
 ## My toolkit
 
