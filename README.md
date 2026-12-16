@@ -1,6 +1,7 @@
 # Patricia Perez
 
 **International SEO & AI Search** · Rio de Janeiro, Brazil
+
 Hi, I'm Patricia.
 
 I’ve spent 10+ years working in organic search across hospitality, aviation, B2B SaaS, and regulated iGaming. I work in Portuguese, English, and Spanish.
