@@ -2,7 +2,7 @@
 
 **International SEO & AI Search** · Rio de Janeiro, Brazil
 
-I’ve spent 10+ years working in organic search across hospitality, aviation, B2B SaaS and regulated iGaming. I work in Portuguese, English and Spanish, and one of my favourite parts of international SEO is figuring out when a strategy that works in one market needs a rethink in another.
+I’ve spent 10+ years working in organic search across hospitality, aviation, B2B SaaS and regulated iGaming. I work in Portuguese, English and Spanish, and one of my favorite parts of international SEO is figuring out when a strategy that works in one market needs a rethink in another.
 
 I’m usually the person asking why the numbers don’t quite add up. A hotel is ranking better, but bookings are down. An AI assistant recommends a brand, but cites a competitor. Which pages, sources or changes could explain the gap?
 
