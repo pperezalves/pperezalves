@@ -12,6 +12,10 @@ I spend time studying how AI search systems retrieve web content, select passage
 
 ## What I’m building
 
+### [AI Search & SEO Playbook](https://github.com/pperezalves/ai-search-playbook)
+
+The framework I use to audit crawlability, entity consistency, and how brands and their websites appear in AI answers.
+
 ### [AI Search Readiness Framework](https://pperezalves.github.io/ai-search-readiness/)
 
 I built this to test how much a section heading affects passage retrieval. I run the same query twice using BM25, once with the paragraph alone and once with its heading, then check which details show up in the top three results.
