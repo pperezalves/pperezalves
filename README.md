@@ -6,10 +6,15 @@ I've spent over a decade working in SEO across international markets. I lead a t
 
 In hospitality, that can be as simple as a hotel listing breakfast as included on its website while a booking platform says it costs extra. Which version ends up in an AI answer? That's one of the questions behind my work.
 
-## Projects in development
+## Featured project
 
-### Hotel listing consistency
-Compare hotel policies and amenities across official websites and online travel agencies (OTAs). Flag conflicting details for review, keeping the original wording and source links so teams can check whether the same room, rate and dates are being compared.
+### OTA & Brand Consistency Checker
+
+[**Try the interactive demo**](https://pperezalves.github.io/ota-consistency-checker/) · [View the code](https://github.com/pperezalves/ota-consistency-checker)
+
+Compare six hotel policies across the official site and two booking channels. Enter the terms manually or use fictional sample data to explore conflicts, missing details and the CSV report.
+
+## Projects in development
 
 ### AI search visibility
 Track which brands appear in answers to a recurring set of questions, which sources get cited and where the answers get the facts wrong. I track mentions and citations separately because a brand can appear in an answer without its website being cited.
