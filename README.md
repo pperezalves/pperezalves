@@ -14,19 +14,9 @@ I spend time studying how AI search systems retrieve web content, select passage
 
 ### [AI Search Readiness Framework](https://pperezalves.github.io/ai-search-readiness/)
 
-What happens when the right answer is on the page, but the search only retrieves half the story? I built a small search index so you can change the copy or the context around a paragraph and inspect exactly which passages come back.
+I built this to test how much a section heading affects passage retrieval. I run the same query twice using BM25, once with the paragraph alone and once with its heading, then check which details show up in the top three results.
 
-Try the hospitality, SaaS and aviation examples, or bring your own pages. The lab uses BM25 to make the retrieval step reproducible.
-
-[Run an experiment ↗](https://pperezalves.github.io/ai-search-readiness/) · [Read the audit protocol](https://github.com/pperezalves/ai-search-readiness#readme)
-
-### [OTA & Brand Consistency Checker](https://pperezalves.github.io/ota-consistency-checker/)
-
-A hotel says breakfast is included. A booking site says it costs extra. Before asking someone to fix it, I want to know whether we’re comparing the same room, rate and dates.
-
-This tool compares eight policies across three sources, highlights conflicting details and keeps excerpts for review. Try it with sample data, public URLs where supported, or pasted policy text.
-
-[Open the tool ↗](https://pperezalves.github.io/ota-consistency-checker/) · [Read the methodology](https://github.com/pperezalves/ota-consistency-checker#readme)
+[Demo](https://pperezalves.github.io/ai-search-readiness/) · [Methodology](https://github.com/pperezalves/ai-search-readiness#readme)
 
 ## Other questions I’m working on
 
