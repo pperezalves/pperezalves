@@ -2,13 +2,13 @@
 
 **International SEO & AI Search** · Rio de Janeiro, Brazil
 
-I’ve spent 10+ years working in organic search across hospitality, aviation, B2B SaaS and regulated iGaming. I work in Portuguese, English and Spanish, and one of my favorite parts of international SEO is figuring out when a strategy that works in one market needs a rethink in another.
+I’ve spent 10+ years working in organic search across hospitality, aviation, B2B SaaS, and regulated iGaming. I work in Portuguese, English, and Spanish.
 
-I’m usually the person asking why the numbers don’t quite add up. A hotel is ranking better, but bookings are down. An AI assistant recommends a brand, but cites a competitor. Which pages, sources or changes could explain the gap?
+My background is in technical SEO and content strategy. I’ve worked on site architecture, migrations, and multilingual sites, and I’m interested in what happens to that content once a search engine or AI system finds it.
 
-That curiosity takes me from crawl data and structured markup to content strategy, AI citations and revenue reporting. When I find myself running the same checks over and over, I look for a way to automate them.
+Lately, AI search has been my favorite part of the work. I’ve been spending time studying how these systems retrieve web content, ground their answers, and select sources to cite. That work went into my [AI Search & SEO Playbook](https://github.com/pperezalves/ai-search-playbook). It covers entity consistency across page copy, schema, and third-party listings; technical checks for whether important pages can be crawled and indexed; and content checks for whether a passage can answer a question on its own. It also separates brand mentions from citations and tracks which URLs actually get linked, so I can tell whether a brand is being recommended and whether its own site is being used as a source.
 
-I spend time studying how AI search systems retrieve web content, select passages and ground answers in source material. I use that research to build audit frameworks that help teams distinguish an access issue from a retrieval gap or a claim the source doesn't support.
+I use this GitHub to share tools I build for that work, from checking structured data and broken links to comparing what a business says on its website with what appears in third-party listings.
 
 ## What I’m building
 
