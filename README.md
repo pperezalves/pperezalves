@@ -34,16 +34,6 @@ I’m studying how passage boundaries and entity names affect retrieval, when a 
 
 In my [AI Search Research Lab experiment](https://github.com/pperezalves/ai-search-research-lab), adding section headings brought three previously missed answers into the results. All three ranked last. The four fictional cases are small enough to inspect by hand.
 
-## Search tools and workflows
-
-| Project | What you can do |
-| --- | --- |
-| [AI Citation Gap Analysis](https://github.com/pperezalves/ai-citation-gap-analysis) | Find answers that mention a brand but cite other sites. |
-| [Search Intelligence Dashboard](https://pperezalves.github.io/search-intelligence-dashboard/) | Compare organic clicks, revenue, mentions, and citations by market. |
-| [Schema Drift Monitor](https://github.com/pperezalves/schema-drift-monitor) | Check which entities and properties changed after a release. |
-| [International SEO Framework](https://github.com/pperezalves/international-seo-framework) | Review market fit and test hreflang relationships across localized pages. |
-| [SEO Automation Workflows](https://github.com/pperezalves/seo-automation-workflows) | Compare two crawls and prioritize new issues using baseline clicks. |
-
 ## My toolkit
 
 Google Search Console, GA4, Screaming Frog, Semrush, Ahrefs, Scrunch and Peec AI.
